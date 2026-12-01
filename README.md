@@ -3,9 +3,7 @@
 A machine learning system that predicts **flood** and **no-flood** conditions from rainfall and
 environmental data. Four classification models (Decision Tree, Random Forest, KNN, XGBoost) are trained
 and compared with standard evaluation metrics, and the best model is served by a **Flask** API to a
-**React** frontend. The app shows short flood safety steps when a flood is predicted, and a brief safety note when it is not.
 
-![Flood prediction result](docs/flood_result.png)
 
 ## Tech stack
 Python · Pandas · NumPy · Scikit-learn · XGBoost · Matplotlib · Flask · React (Vite)
@@ -115,4 +113,3 @@ python ml/train_model.py       # retrains and overwrites backend/model/
    **No flood:** a green card shows "No flood", the probability and two short tips.
 5. The model comparison table at the bottom is loaded from `GET /api/model`.
 
-![No flood result](docs/no_flood_result.png)
