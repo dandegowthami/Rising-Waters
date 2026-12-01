@@ -77,9 +77,9 @@ and a `FloodProbability` value.
 | KNN | 89.7% | 95.5% | 83.8% | 89.2% | 97.5% | 89.6% |
 | Decision Tree | 67.8% | 69.8% | 65.2% | 67.4% | 73.4% | 68.5% |
 
-XGBoost is selected by F1 score. A single decision tree struggles because flood risk depends on all
+Random forest is selected . A single decision tree struggles because flood risk depends on all
 20 factors adding up, which one tree splitting a few features at a time cannot capture well.
-Ensembles (Random Forest, XGBoost) combine many trees and capture it much better.
+Ensembles (Random Forest) combine many trees and capture it much better.
 
 ## How to run
 You need Python 3.9+ and Node.js 18+.
