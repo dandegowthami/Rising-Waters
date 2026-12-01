@@ -62,7 +62,6 @@ and a `FloodProbability` value.
 - **Class balance:** 51% flood, 49% no flood, so no resampling is needed.
 - **Target:** FloodProbability ranges from 0.285 to 0.725 and is centred on 0.50.
 - **Correlation with flood probability:** every factor is positively correlated (0.215–0.229), so no single factor dominates.
-- **Multicollinearity:** the highest correlation between any two factors is 0.013, so the factors are independent.
 - **Key insight:** the sum of all 20 factors correlates almost perfectly (1.0) with flood probability.
   Flood risk comes from many pressures adding up, not from any one factor.
 
@@ -76,7 +75,6 @@ and a `FloodProbability` value.
 ## Model comparison (test set of 10,000)
 | Model | Accuracy | Precision | Recall | F1 | ROC-AUC | 5-fold CV |
 |---|---|---|---|---|---|---|
-| **XGBoost** | **94.5%** | **94.7%** | **94.5%** | **94.6%** | **99.0%** | **94.4%** |
 | Random Forest | 90.3% | 89.9% | 91.3% | 90.6% | 97.1% | 90.5% |
 | KNN | 89.7% | 95.5% | 83.8% | 89.2% | 97.5% | 89.6% |
 | Decision Tree | 67.8% | 69.8% | 65.2% | 67.4% | 73.4% | 68.5% |
