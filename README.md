@@ -1,12 +1,12 @@
 # Rising Waters – Machine Learning Flood Prediction System
 
 A machine learning system that predicts **flood** and **no-flood** conditions from rainfall and
-environmental data. Four classification models (Decision Tree, Random Forest, KNN, XGBoost) are trained
+environmental data. Four classification models (Decision Tree, Random Forest, KNN) are trained
 and compared with standard evaluation metrics, and the best model is served by a **Flask** API to a
 
 
 ## Tech stack
-Python · Pandas · NumPy · Scikit-learn · XGBoost · Matplotlib · Flask · React (Vite)
+Python · Pandas · NumPy · Scikit-learn  · Matplotlib · Flask · React (Vite)
 
 ## Folder structure
 ```
